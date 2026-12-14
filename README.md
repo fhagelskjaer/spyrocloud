@@ -2,8 +2,6 @@
 
 This is the repository for SpyroCloud a point cloud based version of SpyroPose.
 
-It also contains code for the integration of multimodal pose distribution estimation.
-
 ## Installation
 
     uv sync spyrocloud
