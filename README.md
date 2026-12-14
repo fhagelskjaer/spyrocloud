@@ -18,9 +18,9 @@ To download the BOP datasets, please follow the instructions [here](https://bop.
 
 ## Current Model to Run
 
-    uv run -m spyrocloud.scripts.infer scewqdtd data/bop/itodd/test/ 10 data/bop/itodd/models/obj_000010.ply --test_index="1,2" --test_score=True
+    uv run -m spyrocloud.scripts.infer data/spyrocloud/scewqdtd/ data/bop/itodd/test/ 10 data/bop/itodd/models/obj_000010.ply --test_index="1,2" --test_score=True
 
 To speed up inference, pass `--amp=True` to run the vision backbone and MLP heads in bf16 autocast, and/or `--compile_model=True` to `torch.compile` the vision backbone (the first scene will be slower due to one-time compilation):
 
-    uv run -m spyrocloud.scripts.infer scewqdtd data/bop/itodd/test/ 10 data/bop/itodd/models/obj_000010.ply --test_index="1,2" --test_score=True --amp=True --compile_model=True
+    uv run -m spyrocloud.scripts.infer data/spyrocloud/scewqdtd/ data/bop/itodd/test/ 10 data/bop/itodd/models/obj_000010.ply --test_index="1,2" --test_score=True --amp=True --compile_model=True
 
