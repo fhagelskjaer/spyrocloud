@@ -1,0 +1,5 @@
+/data
+.venv
+.ruff_cache
+distfig/
+__pycache__
