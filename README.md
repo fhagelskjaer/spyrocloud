@@ -2,6 +2,8 @@
 
 This is the repository for SpyroCloud a point cloud based version of SpyroPose.
 
+Paper available at [arxiv](https://arxiv.org/pdf/2612.21799) and was presented at ICRAI 2026.
+
 ## Installation
 
     uv sync spyrocloud
